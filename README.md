@@ -11,8 +11,9 @@
 
 - Ich bastle gerade an... irgendwas, wahrscheinlich
 - Ich lerne aktuell: neue Wege, Zeit zu verschwenden (produktiv natürlich)
-- Lieblingssprache: **Java** – weil man nie genug Boilerplate haben kann
+- Lieblingssprache: **Java** - weil man nie genug Boilerplate haben kann
 - Frag mich zu: Java, Debugging um 2 Uhr nachts, warum mein Code "eigentlich" läuft
+- Ich gebe zu viel Geld für Server aus.
 - Fun Fact: Meine besten Ideen kommen genau dann, wenn ich eigentlich schlafen sollte
 
 ---
@@ -30,7 +31,7 @@ und
 
 ### Tech Stack
 
-### Sprachen
+#### Sprachen
 
 <p align="left">
   <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />
@@ -39,7 +40,9 @@ und
   <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
-### Tools
+*ich weiß, HTML und CSS sind keine Sprachen, aber ich brauchte mehr zum Auflisten.*
+
+#### Tools
 
 <p align="left">
   <img src="https://img.shields.io/badge/JetBrains-000000.svg?style=for-the-badge&logo=jetbrains&logoColor=white" />
