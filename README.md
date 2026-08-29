@@ -59,6 +59,8 @@ und
 ---
 
 ### GitHub Stats
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=mmaxx45&hide_title=true&show_icons=true&include_all_commits=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=mmaxx45&hide_title=true&show_icons=true&include_all_commits=true&theme=transparent)
+
 *(aktuell noch wenig zu sehen – 0 Repos, aber viel Potenzial)*
 
 ---
